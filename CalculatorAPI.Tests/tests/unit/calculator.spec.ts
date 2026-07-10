@@ -25,12 +25,14 @@ test.describe('Calculator API - Tests', () => {
     const result = await apiClient.calculateSubtract([20, 5, 3, 2]);
     expect(result.success).toBe(true);
     expect(result.result).toBe(10);
+    expect(result.operation).toBe('subtract');
   });
 
   test('perform multiplication', async () => {
     const result = await apiClient.calculateMultiply([2, 3, 4]);
     expect(result.success).toBe(true);
     expect(result.result).toBe(24);
+    expect(result.operation).toBe('multiply');
   });
 
   test('perform division', async () => {
