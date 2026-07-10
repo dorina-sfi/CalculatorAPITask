@@ -20,6 +20,8 @@ npx playwright test
 
 **Hinweis:** Die Datei 'env.json' in Ordner CalculatorAPI ist aus Sicherheitsgründen nicht im Repository enthalten.
 Sie muss lokal erstellt und mit den benötigten Umgebungswerten konfiguriert werden.
+```bash
 {
   "apiBaseUrl": "http://localhost:5203/api/calculator"
 }
+```
